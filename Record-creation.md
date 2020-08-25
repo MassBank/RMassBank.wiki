@@ -32,7 +32,8 @@ mb <- loadInfolists(mb, system.file("infolists", package="RMassBankData"))
 mb <- mbWorkflow(mb, steps=c(1:3))
 ```
 
-## Create records
+## Create records 
+### part 1, compiling the information
 Step 4 compiles the entire metadata into the `@info` slot for every `children` item:
 ```R
 mb4 <- mbWorkflow(mb, 4)
@@ -46,13 +47,15 @@ The magic is here:
 
 https://github.com/MassBank/RMassBank/blob/17c69e1cc69ef80d18fc0e45f02a3a2ff43549b6/R/createMassBank.R#L257-L267
 
-More or less, for every item in `mb@spectra`, `buildRecord` is called. The `additionalPeaks` (anyone ever use those?) are written into the spectrum here:
+More or less, for every item in `mb@spectra`, `buildRecord` is called. All "augmented" spectra are then put in the `@compiled` slot. Note, the `additionalPeaks` (anyone ever use those?) are written into the spectrum here:
 
 `res <- buildRecord(r, mbdata=mbdata, additionalPeaks=mb@additionalPeaks, filter = filterOK & best)`
 
 The entire `buildRecord` code is in 
 
 https://github.com/MassBank/RMassBank/blob/17c69e1cc69ef80d18fc0e45f02a3a2ff43549b6/R/buildRecord.R
+
+### part 2, flattening to a text file
 
 Step 5 and hopefully soon 6 do nothing at all!
 ```R
