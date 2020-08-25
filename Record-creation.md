@@ -47,8 +47,12 @@ The magic is here:
 https://github.com/MassBank/RMassBank/blob/17c69e1cc69ef80d18fc0e45f02a3a2ff43549b6/R/createMassBank.R#L257-L267
 
 More or less, for every item in `mb@spectra`, `buildRecord` is called. The `additionalPeaks` (anyone ever use those?) are written into the spectrum here:
+
 `res <- buildRecord(r, mbdata=mbdata, additionalPeaks=mb@additionalPeaks, filter = filterOK & best)`
 
+The entire `buildRecord` code is in 
+
+https://github.com/MassBank/RMassBank/blob/17c69e1cc69ef80d18fc0e45f02a3a2ff43549b6/R/buildRecord.R
 
 Step 5 and hopefully soon 6 do nothing at all!
 ```R
