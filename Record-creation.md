@@ -1,0 +1,78 @@
+This describes how records are actually created with the S4power (now main) branch:
+
+## Preparation
+Process the msmsWorkflow
+```R
+library(RMassBank)
+library(RMassBankData)
+file.copy(system.file("list/NarcoticsDataset.csv", 
+                        package="RMassBankData"), "./Compoundlist.csv")
+
+RmbSettingsTemplate("mysettings.ini")
+loadRmbSettings("mysettings.ini")
+w <- newMsmsWorkspace()
+files <- list.files(system.file("spectra", package="RMassBankData"),
+                    ".mzML", full.names = TRUE)
+basename(files)
+                                   
+# To make the workflow faster here, we use only 2 compounds:
+w@files <- files[1:2]
+loadList("./Compoundlist.csv")
+w <- msmsWorkflow(w, mode="pH", steps=c(1:4), archivename = 
+                        "pH_narcotics")
+w <- msmsWorkflow(w, mode="pH", steps=c(5:8), archivename = 
+                    "pH_narcotics")
+```
+
+## Get annotations
+As it was before: 
+```R
+mb <- newMbWorkspace(w)
+mb <- loadInfolists(mb, system.file("infolists", package="RMassBankData"))
+mb <- mbWorkflow(mb, steps=c(1:3))
+```
+
+## Create records
+Step 4 compiles the entire metadata into the `@info` slot for every `children` item:
+```R
+mb4 <- mbWorkflow(mb, 4)
+# The entire record is in here:
+mb4@compiled[[1]]@children[[3]]@info
+# Note also: 
+mb4@compiled_ok
+mb4@compiled_notOk
+```
+
+Step 5 and hopefully soon 6 do nothing at all!
+```R
+mb5 <- mbWorkflow(mb4, 5) # does nothing
+mb6 <- mbWorkflow(mb5, 6) # should be removed, since molfiles are deprecated
+```
+
+The magic happens in step 7, using the function `toMassbank`:
+
+https://github.com/MassBank/RMassBank/blob/17c69e1cc69ef80d18fc0e45f02a3a2ff43549b6/R/createMassBank.R#L1679
+
+https://github.com/MassBank/RMassBank/blob/17c69e1cc69ef80d18fc0e45f02a3a2ff43549b6/R/createMassBank.R#L1481
+
+
+```R
+mb7 <- mbWorkflow(mb6, 7) # flattens and exports
+# does more or less: files <- toMassbank(mb6@compiled)
+```
+
+This can be done for individual `RmbSpectrum2` objects, and you can compare the `@info` slot with the created text record:
+
+```R
+info <- mb6@compiled[[2]]@children[[2]]@info
+record <- toMassbank(mb6@compiled[[2]]@children[[2]])
+```
+
+But in principle, any RmbSpectrum2 will print into the record format! Of course, only what is in @info will go into the record, which usually is not much unless the `mbWorkflow` is run.
+
+```R
+minirecord <- toMassbank(w@spectra[[2]]@children[[3]])
+```
+
+
+
