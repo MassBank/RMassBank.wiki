@@ -2,6 +2,8 @@ This page is supposed to be a loose collection of development proposals for RMas
 
 Use a h2 tag for every proposal. Descriptions may be as long or short as needed; make subsections with h3 if required.
 
+There is no automatic TOC here apparently :(
+
 ## Linting the sourcecode
 *Author: meowcat*
 
