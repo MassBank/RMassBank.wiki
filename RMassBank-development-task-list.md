@@ -65,3 +65,11 @@ I suggest to move this as an option to `msmsRead`. The data should go directly i
 * *Risk: medium*
 
 Existing issue: https://github.com/MassBank/RMassBank/issues/316
+
+## Packing issues into milestones
+I have good experience with using milestones to get things done and to focus on important issues. Issue hoping is not very efficient.
+
+
+* *Author: tsufz*
+* *Scope: broad*
+* *Risk: low*
