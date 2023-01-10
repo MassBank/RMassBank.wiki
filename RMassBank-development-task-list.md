@@ -17,6 +17,14 @@ Use a h2 tag for every proposal. Descriptions may be as long or short as needed;
   * change an implementation in a way that needs to be verified (and since we don't have unit tests, needs to be done by hand)
   * require changes that "make things worse" before "making things better" later
 
+*State*:
+* *idea*: proposal before detailed consideration, something to think about: The author does not necessarily already think this should be done. Mainly for collection / triage.
+* *proposal*: The author thinks this should be done eventually. This should be discussed at the next dev meeting
+* *rejected proposal*: Was discussed at a meeting and rejected.
+* *goal*: Was discussed at a meeting and accepted as something that should eventually be done with no specific priorization.
+* *task*: Was discussed at a meeting and specifically added to the list of things that are being worked on
+
+After the *task* state, items should go to issues & milestones.
 
 There is no automatic TOC here apparently, except for the bar at the right side :(
 
@@ -73,3 +81,5 @@ I have good experience with using milestones to get things done and to focus on 
 * *Author: tsufz*
 * *Scope: broad*
 * *Risk: low*
+
+## 
