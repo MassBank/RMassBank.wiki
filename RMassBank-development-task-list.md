@@ -32,6 +32,7 @@ There is no automatic TOC here apparently, except for the bar at the right side 
 * *Author: meowcat*
 * *Scope: broad*
 * *Risk: minimal*
+* *State: task* to be performed incrementally
 
 Over the years we have amassed a lot of codestyle inconsistencies (and some of the things were bad to start with). We should fix bad practices. 
 * I propose to run [`lintr`](https://www.tidyverse.org/blog/2022/07/lintr-3-0-0/) and fix everything it suggests, with prio 1 to the actual package code (`R` directory).
@@ -42,6 +43,7 @@ Over the years we have amassed a lot of codestyle inconsistencies (and some of t
 * *Author: meowcat*
 * *Scope: broad*
 * *Risk: medium* if done incrementally.
+* *State: task* to be performed incrementally
 
 An awful lot of RMassBank functionality is a bad implementation of what Tidyverse already does well, very crufty ways of doing the equivalent of `mutate`, `bind_rows`, `map`. We could cut out a lot of code and make the code much more readable if we rewrote the code to use tidyverse functionality.
 * The one drawback is that we would add a dependency, since we technically don't yet depend on dplyr and purrr. However these packages are nearly globally installed nowadays.
@@ -52,6 +54,7 @@ An awful lot of RMassBank functionality is a bad implementation of what Tidyvers
 * *Author: meowcat*
 * *Scope: broad*
 * *Risk: minimal*
+* *State: goal*
 
 Old topic, but still not done. We should test more of our code.
 * Maybe using doctests to test directly in our examples (https://hughjonesd.github.io/doctest/articles/doctest.html) would make things easier. My reservation is that the package seems to be quite new.
@@ -62,6 +65,7 @@ Old topic, but still not done. We should test more of our code.
 * *Author: meowcat*
 * *Scope: medium*
 * *Risk: medium*
+* *State: proposal*, was IMO not clearly decided upon
 
 At [Eawag/Uchem](https://github.com/meowcat/RMassBank-scripts/) and at ETH, we already use wrapper scripts that extract EICs for all fragments and measure the correlation to the precursor, this is a second criterion in addition to formula assignment to get better discrimination between noise and signal. The current way is very hacky and uses attributes to tack stuff into the existing S4 objects.
 
@@ -71,6 +75,8 @@ I suggest to move this as an option to `msmsRead`. The data should go directly i
 
 * *Scope: narrow*
 * *Risk: medium*
+* *Author: meowcat*
+* *State: proposal*, was IMO not clearly decided upon
 
 Existing issue: https://github.com/MassBank/RMassBank/issues/316
 
@@ -82,4 +88,10 @@ I have good experience with using milestones to get things done and to focus on 
 * *Scope: broad*
 * *Risk: low*
 
-## 
+## Use templates to render spectra
+* *Scope: medium*
+* *Risk: low*
+* *Author: meowcat*
+* *State: idea*
+
+A [quick POC](https://gist.github.com/meowcat/9a1c64acdcbfc15298b3af8553379483) shows that we could use [jinjar](https://davidchall.github.io/jinjar/) to render spectra using templates rather than by a handmade writer. This is not urgently needed and just one more alternative to using `Spectra`-based IO, but worth a consideration.
