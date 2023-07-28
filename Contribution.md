@@ -11,7 +11,7 @@ Functions in `RMassBank` are traditionally named in `camelCase`. To avoid breaks
 
 ## Import and Export
 ### csv
-Since `readr` functions are superior to other import and export functions, `csv` export and export **must** be written with `readr` functions like `read_csv()`, `write_csv()`, `read_delim()` or `write_delim()`. The main reasons are the performance and that `readr` does not coerce any column names and values. Consider that `readr` stores data as `tbl_df class` (tibble), thus a transformation to `data.frame` might be necessary as some `data.frame` operations cannot be applied to an object of class `tbl_class`.
+Since `readr` functions are superior to other import and export functions, `csv` export and export **must** be written with `readr` functions like `read_csv()`, `write_csv()`, `read_delim()` or `write_delim()`. The main reasons are the performance and that `readr` does not coerce any column names and values. Consider that `readr` stores data as `class` `tbl_df class` (`tibble`), thus a transformation to `data.frame` might be necessary as some `data.frame` operations cannot be applied to an object of `class` `tbl_df`.
 
 ## External functions
 External functions must be properly imported. In the best case in `zzz.R` for a good inventory. Mapping should be avoided, so better import single functions rather than full packages. The call of external functions must follow the good `R coding practice` which suggests for example to write `dplyr::filter()` and not `filter()`, which will call the `base::filter()` producing (unwanted) side effects. This practice ensures the correct function call (and outcome).
