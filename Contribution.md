@@ -16,4 +16,4 @@ Since `readr` functions are superior to other import and export functions, `csv`
 ## External functions
 External functions must be properly imported. In the best case in `zzz.R` for a good inventory. Mapping should be avoided, so better import single functions rather than full packages. The call of external functions must follow the good `R coding practice` which suggests for example to write `dplyr::filter()` and not `filter()`, which will call the `base::filter()` producing (unwanted) side effects. This practice ensures the correct function call (and outcome).
 
-In old code, the function calls will be refactorized each on its time. __New code must follow this convention.__
+In old code, the function calls will be refactorized each on its time. _New code must follow this convention._
