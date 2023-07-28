@@ -8,3 +8,7 @@ Variable names should be written in `snake_case` style. Legacy variables, in oth
 
 ### Functions
 Functions in `RMassBank` are traditionally named in `camelCase`. To avoid breaks on dependent code, function names are coded in `camelCase`.
+
+## Import and Export
+### csv
+Since `readr` functions are superior to other import and export functions, `csv` export and export must be written with `readr` functions like `read_csv()`, `write_csv()`, `read_delim()` or `write_delim()`. The main reasons are the performance and that `readr` does not coerce any column names and values. Consider that `readr` stores data as `tbl_df class` (tibble), thus a transformation to `data.frame` might be necessary as some `data.frame` operations cannot be applied to an object of class `tbl_class`.
