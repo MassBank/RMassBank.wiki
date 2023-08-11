@@ -1,6 +1,6 @@
 # Coding
 ## Tidy coding
-In the long-term, `RMassBank` should be refactorized to tidy code principles supporting the use of the `Tidyverse`. Old functions are rewritten during refactorization each on its time. New functions should be written based on `Tidyverse` principles and functions.
+In the long-term, `RMassBank` should be refactorized to tidy code principles supporting the use of the `Tidyverse`. Old functions are rewritten during refactorization each on its time. New functions should be written based on `Tidyverse` principles and functions. The use of the native pipe operator `|>` is encouraged.
 
 ## Name conventions
 ### Variables
