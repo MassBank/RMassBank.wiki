@@ -1,1 +1,1 @@
-# Copyright(C)
+Copyright(C)
