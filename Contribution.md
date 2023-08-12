@@ -2,6 +2,9 @@
 ## Tidy coding
 In the long-term, `RMassBank` should be refactorized to tidy code principles supporting the use of the `Tidyverse`. Old functions are rewritten during refactorization each on its time. New functions should be written based on `Tidyverse` principles and functions. The use of the native pipe operator `|>` is encouraged.
 
+## Function calls
+For a better readability and reproducibility of the code, all function calls should be in tidy coding. Hence, a function `f(x, y)` should be not called `f(foo, "bar")`, but `f(x = foo, y = "bar")`.
+
 ## Name conventions
 ### Variables
 Variable names should be written in `snake_case` style. Legacy variables, in other cases (e.g. `CamelCase`), will be replaced during refactorization. Varibles must not be named as existing function names.
