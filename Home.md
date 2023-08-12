@@ -4,7 +4,7 @@ If you want to contribute to `RMassBank`, read our [contributor pages](https://g
 
 We provide a short [tutorial](https://github.com/MassBank/RMassBank/wiki/Record-creation) to quickly learn the usage of `RMassBank`.
 
-In the [RMassBank-development-task-list](https://github.com/MassBank/RMassBank/wiki/RMassBank-development-task-list), we keep track of development tasks not yet binned to issues.
+In the [RMassBank-development-task-list](https://github.com/MassBank/RMassBank/wiki/RMassBank-development-task-list), we keep track of our internal development meetings and development tasks not yet binned to issues.
 
 
 
