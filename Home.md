@@ -1,8 +1,6 @@
 Welcome to the RMassBank wiki!
 
-_Contents_
-
-[Contribution](https://github.com/MassBank/RMassBank/wiki/Contribution)
+If you want to contribute to `RMassBank`, read our [contributor pages](https://github.com/MassBank/RMassBank/wiki/Contribution), please. This is alos interesting for active programmers!
 
 [Record-creation](https://github.com/MassBank/RMassBank/wiki/Record-creation)
 
