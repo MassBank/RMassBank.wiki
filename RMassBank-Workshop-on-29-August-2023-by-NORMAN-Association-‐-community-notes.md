@@ -9,12 +9,14 @@ Stravs et al., DOI: 10.1002/jms.3131
 
 Oberacher et al., DOI: 10.1186/s12302-020-00314-9
 
-
 ### Using RMassBank
 
 #### .ini settings file
 
 The settings file contains the annotations which are added to the record. There is a standard format for the annotations. Documentation can be found in the document [MassBankRecordFormat](https://github.com/MassBank/MassBank-web/blob/dev/Documentation/MassBankRecordFormat.md).
+
+My `settings.ini` does not contain the presented information. Solution: The reason is maybe the outdated BioConductor version. You can check the version by running `BiocManager::version()` in R. The latest version is `3.18`. To update run `BiocManager::install(version = "3.18")` The Bioc Version is dependent on the R version.
+
 
 ##### Settings file: spectraList
 
