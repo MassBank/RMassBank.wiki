@@ -1,10 +1,11 @@
 In this glossary, we explain specific functions or other items of `RMassBank`
 
 ## Index
-[Compound list](https://github.com/MassBank/RMassBank/wiki/Glossary#Compound list)
+[compound list](https://github.com/MassBank/RMassBank/wiki/Glossary#compound-list)
+
 [settings](https://github.com/MassBank/RMassBank/wiki/Glossary#settings)
 
-## Compound list
+## compound list
 
 A compound list in CSV format is required to identify all compounds unambiguously. 
 The CSV file is required to have at least the following columns, which are used for 
