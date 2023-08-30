@@ -1,6 +1,6 @@
 ### Welcome to the RMassBank wiki!
 
-- If you want to **contribute** to `RMassBank`, read our [contributor pages](https://github.com/MassBank/RMassBank/wiki/Contributor-instructions), please. This is also interesting for active programmers!
+- If you want to **contribute** to `RMassBank`, read our [contributor pages](https://github.com/MassBank/RMassBank/wiki/Contributor-pages), please. This is also interesting for **active** programmers!
 
 - We give some hints on the successful [installation](https://github.com/MassBank/RMassBank/wiki/Installation-instructions) of `RMassBank` and `RMassBankData`.
 
