@@ -1,6 +1,6 @@
 In this glossary, we explain specific functions or other items of `RMassBank`
 
-## Index
+## index
 [compound list](https://github.com/MassBank/RMassBank/wiki/Glossary#compound-list)
 
 [settings](https://github.com/MassBank/RMassBank/wiki/Glossary#settings)
