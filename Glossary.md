@@ -1,4 +1,4 @@
-In this glossary, we explain specific functions or settings.
+In this glossary, we explain specific functions or other items of `RMassBank`
 
 ## Compound list
 
