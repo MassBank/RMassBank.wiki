@@ -4,6 +4,8 @@
 
 - We give some hints on the successful [installation](https://github.com/MassBank/RMassBank/wiki/Installation) of `RMassBank` and `RMassBankData`.
 
+- In the [glossary](https://github.com/MassBank/RMassBank/wiki/Glossary), we explain functions or other items (e.g. the `settings.ini` or the `Compoundlist.csv`).
+
 - We provide a short [**tutorial**](https://github.com/MassBank/RMassBank/wiki/RMassBank-demonstration-and-record-generation) to quickly learn `RMassBank`.
 
 - In the [RMassBank-development-task-list](https://github.com/MassBank/RMassBank/wiki/RMassBank-development-task-list), we keep track of our internal **development meetings** and **development tasks** not yet binned to issues.
