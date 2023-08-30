@@ -12,22 +12,15 @@ Instructions:
 library(RMassBank)
 library(RMassBankData)
 ```
-## Load the libraries
-```
-# Load libraries
-library(RMassBank)
-library(RMassBankData)
-```
-
 ## Open and review the vignettes. These are tutorial files.
-```
+```R
 # Review the Vignettes (advanced tutorial files)
 browseVignettes("RMassBank")
 ```
 
 ## Working directory
 RMassBank requires a working directory to store and read data.
-```
+```R
 working_directory <- "c:/massbank" # R uses slash not backslash
 
 if (dir.exists(working_directory)) {
