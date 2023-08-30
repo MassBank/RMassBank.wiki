@@ -30,7 +30,7 @@ An example list is provided with the *RMassBankData* package, and can be copied 
 file.copy(system.file("list/NarcoticsDataset.csv", 
 	package="RMassBankData"), "./Compoundlist.csv")
 ```
-## Settings
+## settings
 
 A number of different settings influence RMassBank. They are partly parameters for data processing and partly constants used for annotation.
 
