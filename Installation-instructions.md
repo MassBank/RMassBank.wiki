@@ -65,7 +65,3 @@ __A1:__ There are two options:
 2. Get the URLs of the preset repositories on your computer by running `getOption("repos")` in R to get the current CRAN repository. The URL to Bioconductor is always https://www.bioconductor.org. R connects with `wget`, `curl` or similar technologies and thus the protocol is `TCP` and the port `443`. These are alle information required by your administrators to make a connection available.
 
 To use a preferred repository, you can add the repository to the install commands: `BiocManager::install("package", site_repository = "url_to_repository")` or `install.packages("packages", repos = "url_to_repository")`. [Here](https://cran.r-project.org/mirrors.html), you can find a list of CRAN mirrors to be used as repository.
-
-__Q4:__ Can I bring my own data for processing?
-
-__A4:__ Yes, of course. Find the instructions how to prepare your data [here](https://notes.desy.de/s/29zff08v4#).
