@@ -61,3 +61,7 @@ __A1:__ There are two options:
 2. Get the URLs of the preset repositories on your computer by running `getOption("repos")` in R to get the current CRAN repository. The URL to Bioconductor is always https://www.bioconductor.org. R connects with `wget`, `curl` or similar technologies and thus the protocol is `TCP` and the port `443`. These are alle information required by your administrators to make a connection available.
 
 To use a preferred repository, you can add the repository to the install commands: `BiocManager::install("package", site_repository = "url_to_repository")` or `install.packages("packages", repos = "url_to_repository")`. [Here](https://cran.r-project.org/mirrors.html), you can find a list of CRAN mirrors to be used as repository.
+
+__Q2:__ My `RMassBank` and/or `RMassBankData` is obviously not the latest version.
+
+__A2:__ The version of `RMassBank` or `RMassBankData` is dependent on the `Bioconductor` version. The version is always dependent from the `R` version. You can check the version by running `BiocManager::version()` in R. The latest version is found on [Bioconductur](https://www.bioconductor.org). To update run `BiocManager::install(version = version_number)`.
