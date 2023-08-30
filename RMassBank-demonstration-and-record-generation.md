@@ -47,12 +47,10 @@ RmbSettingsTemplate("mysettings.ini")
 ## Review and edit the settings file
 Open your working directory and review the compound list and the settings.ini.
 
-You could edit the settings by replacing the prefix by a custom one
-
 ## Replace the prefix by any arbitrary and reload the settings
-Read the edit settings 
+In case, the `settings.ini` was changed, it can be readin with:
 
-```
+```R
 loadRmbSettings("mysettings.ini")
 ```
 
@@ -103,71 +101,6 @@ w <- msmsWorkflow(w, mode="pH", steps=c(5:8), archivename =
 The MSMSworkflow is finished.
 
 ## The MassBank record workflow
-Create a workspace, load existing infolists
-
-```
-mb <- newMbWorkspace(w)
-mb <- resetInfolists(mb)
-mb <- loadInfolists(mb, system.file("infolists_incomplete",
-                                    package="RMassBankData"))
-```
-
-Gather additional data of webservices
-
-```
-# Get data of web services
-mb <- mbWorkflow(mb, infolist_path="./Narcotics_infolist.csv")
-```
-You could check the infolist in the working directory.
-
-
-```
-# Load examle info list and finally compile the records
-mb <- resetInfolists(mb)
-mb <- loadInfolists(mb, system.file("infolists", package="RMassBankData"))
-
-# Finally compile records
-mb <-  mbWorkflow(mb)
-```
-If not working, try to skip mol file generation
-```
-mb <- mbWorkflow(mb, steps = c(3,4,7))
-```
-
-## SessionInfo
-Run this to get information on your installed packages and R (which makes communication easier)
-```
-sessionInfo()
-```
-
-
-
-
-
-## Preparation
-Process the msmsWorkflow
-```R
-library(RMassBank)
-library(RMassBankData)
-file.copy(system.file("list/NarcoticsDataset.csv", 
-                        package="RMassBankData"), "./Compoundlist.csv")
-
-RmbSettingsTemplate("mysettings.ini")
-loadRmbSettings("mysettings.ini")
-w <- newMsmsWorkspace()
-files <- list.files(system.file("spectra", package="RMassBankData"),
-                    ".mzML", full.names = TRUE)
-basename(files)
-                                   
-# To make the workflow faster here, we use only 2 compounds:
-w@files <- files[1:2]
-loadList("./Compoundlist.csv")
-w <- msmsWorkflow(w, mode="pH", steps=c(1:4), archivename = 
-                        "pH_narcotics")
-w <- msmsWorkflow(w, mode="pH", steps=c(5:8), archivename = 
-                    "pH_narcotics")
-```
-
 ## Get annotations
 As it was before: 
 ```R
@@ -230,6 +163,12 @@ But in principle, any RmbSpectrum2 will print into the record format! Of course,
 
 ```R
 minirecord <- toMassbank(w@spectra[[2]]@children[[3]])
+```
+
+## SessionInfo
+Run this to get information on your installed packages and R (which makes communication easier)
+```
+sessionInfo()
 ```
 
 
