@@ -10,5 +10,5 @@
 
 - In the [RMassBank-development-task-list](https://github.com/MassBank/RMassBank/wiki/RMassBank-development-task-list), we keep track of our internal **development meetings** and **development tasks** not yet binned to issues.
 
-
+In case of any question on `RMassBank` or generation of data for `MassBank`, do not hesitate to contact us by writing an issue or an [email](mailto::massbank@massbank.eu).
 
