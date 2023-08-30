@@ -15,7 +15,7 @@ In this short tutorial, we provide all the information for a successful installa
 ### Installation only with administrative rights (see note)
 - Install R Studio (you need administration rights).
 - Install Open Babel 3.1.1
-- Optional: install ProteoWizard (e.g. in path `c:\pwiz`)
+- Install ProteoWizard (e.g. in path `c:\pwiz`)
 
 __Notes:__
 - If you don't have an account with administration rights for your computer, ask your administrator for help.
