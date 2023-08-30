@@ -1,14 +1,10 @@
-
+In this short tutorial, we provide all the information for a successful installation of RMassBank and required programs.
 
 ## Download required programs
 
 - Download latest [R version](https://cran.r-project.org) for your operation system
 - Download latest [R Studio Desktop](https://posit.co/download/rstudio-desktop)
 - Download [Open Babel 3.1.1](https://github.com/openbabel/openbabel/releases/tag/openbabel-3-1-1)
-
-## Download optional programs
-The installation of ProteoWizard is optional. It is required, if you want to process your [own data](https://notes.desy.de/s/29zff08v4#).
-
 - Download latest [Proteowizard](https://proteowizard.sourceforge.io/download.html)
 
 ## Installation of required programas
